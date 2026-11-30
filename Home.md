@@ -14,7 +14,7 @@ This page provides a first overview. The next pages introduce the modules and th
 
 ## See the platform in action
 
-https://github.com/user-attachments/assets/a93659ef-0350-4058-8b2c-694b598e7316
+https://github.com/user-attachments/assets/6eb7405e-6cb7-478f-b8ed-f9f5cfe87a80
 
 ## From expertise to learning
 
