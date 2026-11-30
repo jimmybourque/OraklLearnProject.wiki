@@ -1,0 +1,42 @@
+# Navigation
+
+- [[Main page|Home]]
+- **Overview**
+  - [[Modules|P.1.-Modules-Overview]]
+  - [[Workflow|P.2.-Workflow-Overview]]
+- **Foundation**
+  - [[1.1. Infrastructure|1.1.-Infrastructure]]
+  - [[1.1.1. Software architecture|1.1.1.-Software-Architecture]]
+  - [[1.2. Docker Compose deployment|1.2.-Docker-Compose-Deployment]]
+  - [[1.2. Transactions and processors|1.2.-Transactions-and-Processors]]
+  - [[1.3. GRAD overview|1.3.-GRAD-Overview]]
+  - [[1.3.1. GRAD algorithm|1.3.1.-GRAD-Algorithm]]
+  - [[1.4. Data integrity|1.4.-Data-Integrity]]
+  - [[1.5. File retention|1.5.-File-Retention]]
+  - [[1.6. Injection and LLM output protections|1.6.-Prompt-Injection-and-LLM-Output-Protections]]
+- **Integration**
+  - [[2.1. OpenAI integration|2.1.-OpenAI-Integration]]
+- **Flow**
+  - [[3. Book generator|3.-Book-Generator]]
+  - [[4. Structure generator|4.-Structure-Generator]]
+  - [[5. Subject finetuner|5.-Subject-Finetuner]]
+  - [[6. Exam generator|6.-Exam-Generator]]
+- **Using OraklLearn**
+  - [[7. OraklLearn CLI guide|7.-OraklLearn-CLI-How-to]]
+  - [[8.1. UX — Book generator|8.1.-UX-‐-Book-Generator]]
+  - [[8.2. UX — Book editor|8.2.-UX-‐-Book-Editor]]
+  - [[8.3. UX — Deeper book generator|8.3.-UX-‐-Deeper-book-generator]]
+  - [[8.4. UX — Book reader|8.4.-UX-‐-Book-Reader]]
+  - [[8.5. UX — Exam generator|8.5.-UX-‐-Exam-Generator]]
+  - [[8.6. UX — Exam editor|8.6.-UX-‐-Exam-Editor]]
+  - [[8.7. UX — Exam practicing|8.7.-UX-‐-Exam-Practicing]]
+  - [[8.8. UX — Catalog search|8.8.-UX-‐-Catalog-Search]]
+- **Configuration**
+  - [[C.1. User portal|C.1.-User-portal-configuration]]
+  - [[C.2. Admin portal|C.2.-Admin-portal-configuration]]
+  - [[C.3. Generator|C.3.-Generator-configuration]]
+  - [[C.4. Indexer|C.4.-Indexer-configuration]]
+  - [[C.5. Catalog|C.5.-Catalog-configuration]]
+  - [[C.A. Common Security Configuration|C.A.-Common-Security-Configuration]]
+- **Monitoring**
+  - [[Azure Tools|M.1.-Azure-Monitoring]]

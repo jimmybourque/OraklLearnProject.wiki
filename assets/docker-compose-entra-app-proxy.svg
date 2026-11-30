@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820" role="img" aria-labelledby="title desc">
+  <title id="title">OraklLearn Docker Compose deployment with Microsoft Entra Application Proxy</title>
+  <desc id="desc">Users connect to Microsoft Entra Application Proxy, which forwards to the Web API and Admin API on a private Windows Docker host. Catalog, generators and indexer remain private. Docker services connect outbound to Azure Service Bus, Azure Blob Storage and OpenAI.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#102a43" flood-opacity="0.18"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#486581"/></marker>
+    <style>
+      .title { font: 700 29px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .heading { font: 700 21px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .service { font: 600 17px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .small { font: 15px Segoe UI, Arial, sans-serif; fill: #486581; }
+      .box { fill: white; stroke: #bcccdc; stroke-width: 2; rx: 12; filter: url(#shadow); }
+      .cloud { fill: #e6f6ff; stroke: #2f80ed; stroke-width: 2; rx: 18; }
+      .host { fill: #f5f7fa; stroke: #829ab1; stroke-width: 2; rx: 18; }
+      .private { fill: #e8f5e9; stroke: #27ae60; stroke-width: 2; rx: 14; }
+      .worker { fill: #fff4e5; stroke: #f2994a; stroke-width: 2; rx: 10; }
+      .line { stroke: #486581; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 9 8; }
+    </style>
+  </defs>
+  <rect width="1500" height="820" fill="#fff"/>
+  <text x="750" y="48" text-anchor="middle" class="title">OraklLearn — Docker Compose + Microsoft Entra Application Proxy</text>
+
+  <rect x="55" y="120" width="250" height="180" class="cloud"/>
+  <text x="180" y="165" text-anchor="middle" class="heading">External users</text>
+  <text x="180" y="205" text-anchor="middle" class="small">Portal users</text>
+  <text x="180" y="235" text-anchor="middle" class="small">Administrators</text>
+  <text x="180" y="275" text-anchor="middle" class="small">HTTPS</text>
+
+  <rect x="365" y="100" width="330" height="220" class="cloud"/>
+  <text x="530" y="145" text-anchor="middle" class="heading">Microsoft Entra ID</text>
+  <text x="530" y="190" text-anchor="middle" class="small">Authentication</text>
+  <text x="530" y="220" text-anchor="middle" class="small">Application Proxy</text>
+  <text x="530" y="250" text-anchor="middle" class="small">Pre-authentication</text>
+  <text x="530" y="280" text-anchor="middle" class="small">Published URLs</text>
+
+  <rect x="55" y="390" width="640" height="250" class="cloud"/>
+  <text x="85" y="430" class="heading">Azure and AI platform services</text>
+  <rect x="90" y="475" width="175" height="85" class="box"/>
+  <text x="177" y="510" text-anchor="middle" class="service">Azure Service Bus</text>
+  <text x="177" y="537" text-anchor="middle" class="small">fast · moderated · slow · indexing</text>
+  <rect x="285" y="475" width="175" height="85" class="box"/>
+  <text x="372" y="510" text-anchor="middle" class="service">Azure Blob Storage</text>
+  <text x="372" y="537" text-anchor="middle" class="small">catalog · profiles · traces</text>
+  <rect x="480" y="475" width="175" height="85" class="box"/>
+  <text x="567" y="510" text-anchor="middle" class="service">OpenAI</text>
+  <text x="567" y="537" text-anchor="middle" class="small">content and audio</text>
+
+  <rect x="760" y="75" width="680" height="650" class="host"/>
+  <text x="800" y="120" class="heading">Private Windows host</text>
+  <text x="800" y="148" class="small">Docker Compose stack</text>
+
+  <rect x="810" y="180" width="580" height="205" class="private"/>
+  <text x="840" y="220" class="heading">edge / application networks</text>
+  <rect x="840" y="255" width="220" height="82" class="box"/>
+  <text x="950" y="288" text-anchor="middle" class="service">Web API</text>
+  <text x="950" y="315" text-anchor="middle" class="small">host port 9500</text>
+  <rect x="1140" y="255" width="220" height="82" class="box"/>
+  <text x="1250" y="288" text-anchor="middle" class="service">Admin API</text>
+  <text x="1250" y="315" text-anchor="middle" class="small">host port 9501</text>
+
+  <rect x="810" y="420" width="580" height="125" class="private"/>
+  <text x="840" y="458" class="heading">application network</text>
+  <rect x="1030" y="475" width="220" height="55" class="box"/>
+  <text x="1140" y="508" text-anchor="middle" class="service">Catalog</text>
+  <text x="1280" y="508" class="small">no host port</text>
+
+  <rect x="810" y="580" width="580" height="110" class="worker"/>
+  <text x="840" y="620" class="heading">workers network</text>
+  <text x="840" y="655" class="small">Generators (fast, moderated, slow) · Indexer</text>
+  <text x="840" y="680" class="small">No public ports</text>
+
+  <path d="M305 205 L365 205" class="line"/>
+  <path d="M695 205 L760 205" class="line"/>
+  <text x="326" y="190" class="small">sign-in</text>
+  <text x="704" y="190" class="small">connector tunnel</text>
+  <path d="M950 337 L1080 475" class="line dash"/>
+  <path d="M1250 337 L1200 475" class="line dash"/>
+  <text x="1000" y="410" class="small">internal HTTP</text>
+  <path d="M840 337 C700 390 610 440 460 475" class="line dash"/>
+  <path d="M950 337 C760 410 600 455 372 475" class="line dash"/>
+  <path d="M1050 620 C900 620 760 600 655 545" class="line dash"/>
+
+  <text x="750" y="775" text-anchor="middle" class="small">Only Web API and Admin API are published through Application Proxy; Catalog and workers remain private.</text>
+</svg>
