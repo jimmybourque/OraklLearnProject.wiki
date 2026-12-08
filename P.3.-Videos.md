@@ -2,17 +2,16 @@
 
 ## 1. Quick View
 
-https://github.com/user-attachments/assets/92a10f1e-3047-47a2-8fcf-74159c80b36a
+https://github.com/user-attachments/assets/55c411cd-20cd-46c3-9ab1-e1d5dd6443e4
 
-## 2. Visite des modules de la plateforme
+## 2. Tour of the platform’s modules
 
-https://github.com/user-attachments/assets/79f15346-f152-4fd1-b4c8-9ff5db9dc385
+https://github.com/user-attachments/assets/27356a98-b7b7-4813-a9c4-8e5a7066f608
 
-## 3. La génération d'un livre
+## 3. Generating a book
 
-https://github.com/user-attachments/assets/3c1b34b9-9d81-4582-934c-3666ac06712e
+https://github.com/user-attachments/assets/95675565-9380-4e55-9631-1b83d6a824ab
 
-## 4. Les fichiers de configurations
+## 4. Configuration files
 
-https://github.com/user-attachments/assets/345e4386-d5c5-4188-9038-e609b3ad38ba
-
+https://github.com/user-attachments/assets/af51d256-6260-4844-9204-b070e1ac1ed1
