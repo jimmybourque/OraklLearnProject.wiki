@@ -4,6 +4,7 @@
 - **Overview**
   - [[Modules|P.1.-Modules-Overview]]
   - [[Workflow|P.2.-Workflow-Overview]]
+  - [[Videos|P.3.-Videos]]
 - **Foundation**
   - [[1.1. Infrastructure|1.1.-Infrastructure]]
   - [[1.1.1. Software architecture|1.1.1.-Software-Architecture]]
